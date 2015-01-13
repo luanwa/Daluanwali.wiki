@@ -1,5 +1,3 @@
-# API Reference
-
 **General Form of API:**
 **http://luanwa.sagnitude.com/?action={0}&para1={1}&para2={2}**
 
